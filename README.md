@@ -92,6 +92,16 @@ This repository is aligned with Kotlin 2.4.20 and the official coding style:
 - [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines)
 - [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization)
 
+## Contributing
+
+Issues and pull requests are welcome, from typo fixes to new lessons. Keep each lesson in its own runnable file and run `./gradlew build runAllLessons runModern` before you send a pull request.
+
+## Support
+
+If this repository helps you, you can buy me a cup of coffee. ☕
+
+[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/halilozel1903)
+
 ## License
 
 This project is released under the [MIT License](LICENSE).
