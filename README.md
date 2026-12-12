@@ -1,5 +1,9 @@
 # Kotlin Tutorials
 
+[![CI](https://github.com/halilozel1903/KotlinTutorials/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/KotlinTutorials/actions/workflows/ci.yml)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.4.20-7F52FF?logo=kotlin&logoColor=white)](gradle/libs.versions.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 ![Project image](kotlin2023.jpeg)
 
 A structured Kotlin learning repository that starts with the language fundamentals and progresses to modern Kotlin 2.4 patterns used in production. Every lesson is a small, runnable file.
