@@ -30,7 +30,7 @@ class Modern2026SmokeTest {
         val labels = listOf(
             ScreenState.Idle,
             ScreenState.Loading,
-            ScreenState.Content("Kotlin 2.4"),
+            ScreenState.Content("Kotlin 2.5"),
             ScreenState.Failure("Timeout")
         ).map { state ->
             when (state) {
