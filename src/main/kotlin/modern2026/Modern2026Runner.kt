@@ -1,7 +1,7 @@
 package modern2026
 
 fun main() {
-    println("=== Kotlin 2.4 Modern Lessons ===")
+    println("=== Kotlin 2.5 Modern Lessons ===")
 
     lessonSealedAndDataObject2026()
     lessonValueClassAndTypeSafety2026()

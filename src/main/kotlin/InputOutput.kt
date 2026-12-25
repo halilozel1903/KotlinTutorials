@@ -1,7 +1,7 @@
 /**
  * Demonstrates basic console input and output in Kotlin.
  *
- * Prefer [readlnOrNull] over the deprecated `readLine()`.
+ * Prefer [readlnOrNull] over the older `readLine()`.
  */
 fun lessonInputOutput() {
     println("1. println")
